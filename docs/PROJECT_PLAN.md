@@ -99,7 +99,7 @@ flowchart LR
 | **AI SDK & Model** | `google-genai` (`>= 3.5.0`) + `gemini-4-hydrogen` | Current official Google SDK using the Interactions API (`client.interactions.create`), stateful conversations (`previous_interaction_id`), and SSE streaming. |
 | **Backend Server** | `FastAPI` + `uvicorn[standard]` | Lightweight async server, native SSE streaming, and auto-generated interactive API docs at `/docs` for demos and screenshots. |
 | **CLI Client** | Python + `httpx` + `rich` | Satisfies the terminal client requirement with streamed output, `/stats`, `/diag`, and `/history` commands. |
-| **Web Client** | Vanilla HTML / CSS / JS | Served directly by FastAPI—no Node.js/React build step required. |
+| **Web Client** | React TypeScript + Tailwindcss + Vite | served by Vite build step. |
 | **Database** | `SQLite` (`sqlite3`) | Built into Python with zero setup; easy to inspect and screenshot in *DB Browser for SQLite*. |
 | **Network Diagnostics** | Python `socket`, `ssl`, `time` | Live DNS lookup, TCP handshake timing, TLS version/cipher inspection, and request RTT measurement. |
 | **Secrets / Config** | `python-dotenv` (`.env`) | Keeps `GEMINI_API_KEY` out of source code and Git history. |
@@ -127,9 +127,7 @@ gemini-net-chat/
 │   └── cli_client.py         # Interactive Python terminal client (streaming + /stats, /diag, /history)
 │
 ├── web/
-│   ├── index.html            # Browser chat UI + live network diagnostics panel
-│   ├── style.css             # Styling
-│   └── app.js                # Fetch + SSE stream reader + history viewer
+│   ├── React Typescript Tailwindcss 
 │
 └── docs/
     ├── topology/             # Visio / draw.io topology source & exported PNGs
