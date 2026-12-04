@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.pyc
+
+# Local SQLite database
+*.db
+*.sqlite3
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
