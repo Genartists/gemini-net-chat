@@ -4,3 +4,4 @@ uvicorn[standard]
 httpx
 rich
 python-dotenv
+pytest
